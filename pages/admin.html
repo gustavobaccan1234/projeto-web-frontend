@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin — DevPulse Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">
+        <img src="../img/logo.svg" alt="Logo DevPulse Academy" width="40" height="40">
+        <span>DevPulse Academy</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Início</a></li>
+          <li><a href="../index.html#cursos" class="nav-link">Cursos</a></li>
+          <li><a href="cadastro.html" class="nav-link">Cadastro</a></li>
+          <li><a href="login.html" class="nav-link">Login</a></li>
+          <li><a href="admin.html" class="nav-link nav-link-admin active">Admin</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-section">
+    <div class="container admin-wrapper">
+      <section class="admin-card">
+        <h1>Painel Administrativo — Cadastro de Usuários</h1>
+        <p class="form-subtitle">
+          Cadastre novos usuários na aplicação. Os registros são salvos localmente no navegador via Local Storage.
+        </p>
+
+        <form id="form-admin">
+          <div class="form-group">
+            <label for="admin-nome">Nome do usuário</label>
+            <input type="text" id="admin-nome" name="nome" placeholder="Digite o nome do usuário" required>
+          </div>
+
+          <div class="form-group">
+            <label for="admin-email">E-mail</label>
+            <input type="email" id="admin-email" name="email" placeholder="Digite o e-mail do usuário" required>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" id="btn-cadastrar" class="btn btn-primary">Cadastrar</button>
+            <button type="button" id="btn-limpar" class="btn btn-secondary">Limpar Campos</button>
+          </div>
+
+          <p id="feedback-msg" class="feedback-msg" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="admin-card">
+        <div class="list-header">
+          <h2>Usuários Cadastrados</h2>
+          <span id="contador-usuarios" class="user-count">0 usuários</span>
+        </div>
+
+        <div class="search-bar">
+          <div class="form-group">
+            <label for="campo-pesquisa">Pesquisar por nome ou e-mail</label>
+            <input type="text" id="campo-pesquisa" placeholder="Digite para filtrar a lista...">
+          </div>
+
+          <div class="form-group">
+            <label for="tipo-pesquisa">Campo de pesquisa</label>
+            <select id="tipo-pesquisa">
+              <option value="todos">Nome ou E-mail</option>
+              <option value="nome">Somente Nome</option>
+              <option value="email">Somente E-mail</option>
+            </select>
+          </div>
+
+          <button type="button" id="btn-limpar-pesquisa" class="btn btn-secondary">Limpar Pesquisa</button>
+          <button type="button" id="btn-excluir-todos" class="btn btn-danger">Excluir Todos</button>
+        </div>
+
+        <ul id="lista-usuarios" class="user-list"></ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 DevPulse Academy — Projeto de Programação Web Front-End.</p>
+      <ul class="footer-links">
+        <li><a href="curriculo.html">Currículo do Desenvolvedor</a></li>
+        <li><a href="../index.html">Página Inicial</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="../js/admin.js"></script>
+</body>
+</html>

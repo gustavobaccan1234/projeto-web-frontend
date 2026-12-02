@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro — DevPulse Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">
+        <img src="../img/logo.svg" alt="Logo DevPulse Academy" width="40" height="40">
+        <span>DevPulse Academy</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Início</a></li>
+          <li><a href="../index.html#cursos" class="nav-link">Cursos</a></li>
+          <li><a href="cadastro.html" class="nav-link active">Cadastro</a></li>
+          <li><a href="login.html" class="nav-link">Login</a></li>
+          <li><a href="admin.html" class="nav-link nav-link-admin">Admin</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-section">
+    <div class="container">
+      <section class="form-card">
+        <h1>Crie sua conta</h1>
+        <p class="form-subtitle">Preencha seus dados abaixo para se cadastrar e acessar a área de login.</p>
+
+        <form action="login.html" method="get">
+          <fieldset>
+            <legend>Dados Pessoais</legend>
+
+            <div class="form-group">
+              <label for="nome">Nome completo</label>
+              <input type="text" id="nome" name="nome" placeholder="Ex.: Ana Paula Silva" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="Ex.: ana.silva@email.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="telefone">Telefone</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" required>
+            </div>
+
+            <div class="form-group">
+              <label for="nascimento">Data de nascimento</label>
+              <input type="date" id="nascimento" name="nascimento" required>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Preferências e Acesso</legend>
+
+            <div class="form-group">
+              <label for="area">Área de interesse</label>
+              <select id="area" name="area" required>
+                <option value="">Selecione uma área</option>
+                <option value="web">Desenvolvimento Web Full Stack</option>
+                <option value="dados">Engenharia de Dados com Python</option>
+                <option value="uiux">UI/UX Design Moderno</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="senha">Senha</label>
+              <input type="password" id="senha" name="senha" minlength="6" placeholder="Mínimo de 6 caracteres" required>
+            </div>
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Finalizar Cadastro</button>
+            <button type="reset" class="btn btn-secondary">Limpar Formulário</button>
+          </div>
+        </form>
+
+        <p class="form-note">
+          Já possui uma conta? <a href="login.html">Acesse a página de login</a>.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 DevPulse Academy — Projeto de Programação Web Front-End.</p>
+      <ul class="footer-links">
+        <li><a href="curriculo.html">Currículo do Desenvolvedor</a></li>
+        <li><a href="../index.html">Página Inicial</a></li>
+        <li><a href="admin.html">Painel Admin</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

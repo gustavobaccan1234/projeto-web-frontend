@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — DevPulse Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">
+        <img src="../img/logo.svg" alt="Logo DevPulse Academy" width="40" height="40">
+        <span>DevPulse Academy</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Início</a></li>
+          <li><a href="../index.html#cursos" class="nav-link">Cursos</a></li>
+          <li><a href="cadastro.html" class="nav-link">Cadastro</a></li>
+          <li><a href="login.html" class="nav-link active">Login</a></li>
+          <li><a href="admin.html" class="nav-link nav-link-admin">Admin</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-section">
+    <div class="container">
+      <section class="form-card">
+        <h1>Acessar plataforma</h1>
+        <p class="form-subtitle">Informe seu e-mail e senha para entrar na sua conta.</p>
+
+        <form action="../index.html" method="get">
+          <div class="form-group">
+            <label for="login-email">E-mail</label>
+            <input type="email" id="login-email" name="email" placeholder="seu.email@exemplo.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="login-senha">Senha</label>
+            <input type="password" id="login-senha" name="senha" placeholder="Digite sua senha" required>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Entrar</button>
+            <a href="cadastro.html" class="btn btn-secondary">Criar conta</a>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 DevPulse Academy — Projeto de Programação Web Front-End.</p>
+      <ul class="footer-links">
+        <li><a href="curriculo.html">Currículo do Desenvolvedor</a></li>
+        <li><a href="../index.html">Página Inicial</a></li>
+        <li><a href="admin.html">Painel Admin</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

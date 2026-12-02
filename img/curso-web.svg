@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220" role="img" aria-label="Curso Desenvolvimento Web Full Stack">
+  <rect width="400" height="220" fill="#eef2ff"/>
+  <rect x="40" y="32" width="320" height="156" rx="12" fill="#1e293b"/>
+  <rect x="40" y="32" width="320" height="28" rx="12" fill="#4f46e5"/>
+  <circle cx="62" cy="46" r="5" fill="#ffffff"/>
+  <circle cx="80" cy="46" r="5" fill="#c7d2fe"/>
+  <rect x="64" y="80" width="120" height="12" rx="6" fill="#10b981"/>
+  <rect x="64" y="104" width="220" height="10" rx="5" fill="#94a3b8"/>
+  <rect x="64" y="124" width="180" height="10" rx="5" fill="#38bdf8"/>
+  <rect x="64" y="148" width="90" height="20" rx="6" fill="#4f46e5"/>
+</svg>
