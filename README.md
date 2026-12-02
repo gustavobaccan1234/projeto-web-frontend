@@ -26,7 +26,7 @@ Aplicação web responsiva desenvolvida para a disciplina de **Programação Web
 ## Estrutura do Projeto
 
 ```text
-projeto-web-devpulse/
+projeto-web-frontend/
 ├── index.html
 ├── README.md
 ├── CONTEXTO_PROJETO.md
