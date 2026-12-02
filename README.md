@@ -65,4 +65,4 @@ projeto-web-devpulse/
 
 ## Integrantes
 
-- **Gustavo Baccan** *(adicione os demais integrantes da equipe, se houver)*
+- **Gustavo Baccan**
