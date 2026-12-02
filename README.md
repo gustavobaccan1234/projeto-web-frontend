@@ -4,7 +4,7 @@ Aplicação web responsiva desenvolvida para a disciplina de **Programação Web
 
 ## Demonstração (GitHub Pages)
 
-- **Site publicado:** `https://SEU-USUARIO.github.io/SEU-REPOSITORIO/` *(substitua pelo seu link após ativar o GitHub Pages)*
+- **Site publicado:** `https://gustavobaccan1234.github.io/projeto-web-frontend/`
 
 ## Funcionalidades Implementadas
 
