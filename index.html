@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevPulse Academy — Plataforma de Cursos de Tecnologia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="img/logo.svg" alt="Logo DevPulse Academy" width="40" height="40">
+        <span>DevPulse Academy</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Início</a></li>
+          <li><a href="#cursos" class="nav-link">Cursos</a></li>
+          <li><a href="pages/cadastro.html" class="nav-link">Cadastro</a></li>
+          <li><a href="pages/login.html" class="nav-link">Login</a></li>
+          <li><a href="pages/admin.html" class="nav-link nav-link-admin">Admin</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-badge">Formação prática em tecnologia</span>
+          <h1>Aprenda as tecnologias do futuro hoje mesmo</h1>
+          <p>
+            A DevPulse Academy oferece trilhas completas de programação web, engenharia de dados e
+            design de interfaces para impulsionar sua carreira com projetos reais.
+          </p>
+          <div class="hero-actions">
+            <a href="pages/cadastro.html" class="btn btn-primary">Começar Agora</a>
+            <a href="#cursos" class="btn btn-secondary">Ver Cursos</a>
+          </div>
+        </div>
+        <div>
+          <img src="img/hero-dev.svg" alt="Ilustração de código e interface moderna" width="560" height="380">
+        </div>
+      </div>
+    </section>
+
+    <section id="cursos" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Nossos Cursos em Destaque</h2>
+          <p>Escolha a trilha ideal para o seu momento profissional e estude no seu próprio ritmo.</p>
+        </div>
+
+        <div class="courses-grid">
+          <article class="course-card">
+            <img src="img/curso-web.svg" alt="Ilustração do curso Desenvolvimento Web Full Stack" width="400" height="220">
+            <div class="course-body">
+              <span class="course-tag">Front-End &amp; Back-End</span>
+              <h3>Desenvolvimento Web Full Stack</h3>
+              <p>Domine HTML5, CSS3, JavaScript moderno, APIs REST e bancos de dados relacionais do zero ao deploy.</p>
+              <div class="course-footer">
+                <span class="course-price">R$ 499,00</span>
+                <a href="pages/cadastro.html" class="btn btn-primary btn-sm">Inscrever-se</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <img src="img/curso-dados.svg" alt="Ilustração do curso Engenharia de Dados e Python" width="400" height="220">
+            <div class="course-body">
+              <span class="course-tag">Dados &amp; Automação</span>
+              <h3>Engenharia de Dados com Python</h3>
+              <p>Construa pipelines de dados, automações eficientes, consultas SQL avançadas e integrações corporativas.</p>
+              <div class="course-footer">
+                <span class="course-price">R$ 420,00</span>
+                <a href="pages/cadastro.html" class="btn btn-primary btn-sm">Inscrever-se</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <img src="img/curso-uiux.svg" alt="Ilustração do curso UI/UX Design Moderno" width="400" height="220">
+            <div class="course-body">
+              <span class="course-tag">Design Digital</span>
+              <h3>UI/UX Design Moderno</h3>
+              <p>Aprenda arquitetura da informação, prototipação responsiva e boas práticas de acessibilidade na web.</p>
+              <div class="course-footer">
+                <span class="course-price">R$ 350,00</span>
+                <a href="pages/cadastro.html" class="btn btn-primary btn-sm">Inscrever-se</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="diferenciais" class="section benefits-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Por que escolher a DevPulse Academy?</h2>
+          <p>Recursos pensados para garantir aprendizado contínuo e aplicação imediata no mercado.</p>
+        </div>
+
+        <ul class="benefits-list">
+          <li class="benefit-item">
+            <img src="img/icon-certificado.svg" alt="Ícone de certificado" width="32" height="32">
+            <div>
+              <h3>Certificado Reconhecido</h3>
+              <p>Emita seu certificado digital ao concluir os projetos práticos de cada formação.</p>
+            </div>
+          </li>
+
+          <li class="benefit-item">
+            <img src="img/icon-vitalicio.svg" alt="Ícone de acesso vitalício" width="32" height="32">
+            <div>
+              <h3>Acesso Vitalício</h3>
+              <p>Revise aulas, materiais complementares e atualizações sempre que precisar.</p>
+            </div>
+          </li>
+
+          <li class="benefit-item">
+            <img src="img/icon-comunidade.svg" alt="Ícone de comunidade" width="32" height="32">
+            <div>
+              <h3>Comunidade Ativa</h3>
+              <p>Troque experiências com outros estudantes e receba feedback em projetos reais.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 DevPulse Academy — Projeto de Programação Web Front-End.</p>
+      <ul class="footer-links">
+        <li><a href="pages/curriculo.html">Currículo do Desenvolvedor</a></li>
+        <li><a href="pages/cadastro.html">Cadastro</a></li>
+        <li><a href="pages/admin.html">Painel Admin</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
